@@ -3,8 +3,8 @@
 Zero-dependency working memory engine, cryptographic SHA-256 Merkle reasoning DAG, CLI, HTTP REST API, interactive HTML5 Braille DAG Studio, and stdio JSON-RPC 2.0 MCP server for AI agents.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-000000.svg)](https://opensource.org/licenses/MIT)
-[![MCP: JSON-RPC 2.0 stdio](https://img.shields.io/badge/MCP-JSON--RPC_2.0_Stdio-000000)](https://github.com/1nc0gn30/chain-of-thoughts)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-000000)](https://github.com/1nc0gn30/chain-of-thoughts)
+[![MCP: JSON-RPC 2.0 stdio](https://img.shields.io/badge/MCP-JSON--RPC_2.0_Stdio-000000)](https://github.com/NullAITech/chain-of-thoughts)
+[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-000000)](https://github.com/NullAITech/chain-of-thoughts)
 [![Open Access: 100% Free](https://img.shields.io/badge/Access-100%25_Free_%26_Unlocked-000000)](https://nullai.tech)
 
 ---
@@ -27,7 +27,7 @@ Zero-dependency working memory engine, cryptographic SHA-256 Merkle reasoning DA
 Requires **Python 3.9+** (for the MCP server and test suite) and/or **Node.js 18+** (for the CLI and HTTP server). Zero third-party packages are needed.
 
 ```bash
-git clone https://github.com/1nc0gn30/chain-of-thoughts.git
+git clone https://github.com/NullAITech/chain-of-thoughts.git
 cd chain-of-thoughts
 
 # Run the test suite (unit + MCP stdio + CLI + HTTP integration)
